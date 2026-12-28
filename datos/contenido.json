@@ -355,6 +355,27 @@
     ],
     "local": [
       {
+        "id": "168e2268-672f-41f1-9a0a-51e2e99d58bf",
+        "img": "contenido/imagenes/local--1000064021--my6mli2p76.jpg",
+        "cat": "local",
+        "etq": "Nueva",
+        "tit": "Clima al momento",
+        "res": "Estado del clima",
+        "cuerpo": [
+          "🌤️ PRONÓSTICO DEL TIEMPO: Días soleados y mañanas frías en Valle de Santa Elena, Saltillo",
+          "Saltillo, Coahuila. – Se espera una semana con condiciones mayormente soleadas en el sector de Valle de Santa Elena, al norte de Saltillo, con temperaturas agradables durante el día y un marcado descenso térmico durante las noches y primeras horas de la mañana.",
+          "De acuerdo con el pronóstico compartido, las temperaturas máximas oscilarán entre los 16 y 23 grados centígrados, mientras que las mínimas se ubicarán entre 1 y 10 grados.",
+          "📊 Pronóstico para los próximos días:",
+          "- Lunes: 17° máxima y 1° mínima.\n- Martes: 16° máxima y 5° mínima.\n- Miércoles: 20° máxima y 7° mínima.\n- Jueves: 23° máxima y 8° mínima.\n- Viernes: 23° máxima y 8° mínima.\n- Sábado: 23° máxima y 10° mínima.",
+          "🌧️ Baja probabilidad de lluvia",
+          "La probabilidad de precipitaciones se mantiene prácticamente nula, entre 0 y 1%, con predominio de cielos despejados y algunas nubes durante el fin de semana.",
+          "RECOMENDACIÓN: Se recomienda a la población tomar precauciones durante las primeras horas del día, especialmente ante las bajas temperaturas previstas para el inicio de semana. También es conveniente mantenerse hidratado y protegerse de los cambios bruscos de temperatura.",
+          "📍 Información meteorológica correspondiente al sector Valle de Santa Elena, Saltillo, Coahuila.",
+          "PULSO NOTICIOSO\nLatiendo por la verdad.\nwww.pulsonoticioso.org"
+        ],
+        "meta": "Redacción · 27 de diciembre"
+      },
+      {
         "id": "1c46e908-84f8-45c4-a338-b99275233ab6",
         "img": "contenido/imagenes/local--1000062827--my2fwokb1g.jpg",
         "cat": "local",
